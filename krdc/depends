@@ -23,3 +23,4 @@ extra-cmake-modules make
 freerdp make
 kdoctools make
 libvncserver make
+spice-gtk make
