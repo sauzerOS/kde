@@ -1,8 +1,5 @@
 #!/bin/bash -e
 
-# fix build with flex
-patch -Np1 -i ad077fe3b806c247bc433eaebf34baaceba35f7a.patch
-
 cmake -B build                            \
       -D CMAKE_INSTALL_PREFIX=/usr        \
       -D CMAKE_INSTALL_LIBEXECDIR=libexec \
